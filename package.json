@@ -1,0 +1,29 @@
+{
+  "name": "mbeat-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MBeat - Intelligent Music Orchestration for Developers",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "clean": "npm run clean --workspaces && rm -rf node_modules",
+    "dev:extension": "npm run dev -w @mbeat/extension",
+    "dev:spotify": "npm run dev -w @mbeat/mcp-spotify",
+    "dev:outlook": "npm run dev -w @mbeat/mcp-outlook",
+    "dev:ide-monitor": "npm run dev -w @mbeat/mcp-ide-monitor"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "author": "MBeat Team",
+  "license": "MIT"
+}
+

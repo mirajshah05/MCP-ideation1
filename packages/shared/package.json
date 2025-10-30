@@ -1,0 +1,20 @@
+{
+  "name": "@mbeat/shared",
+  "version": "0.1.0",
+  "description": "Shared utilities and types for MBeat",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": ["mbeat", "shared", "utilities"],
+  "author": "MBeat Team",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
+
